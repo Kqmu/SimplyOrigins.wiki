@@ -137,9 +137,9 @@ Color Blindness vision for Wolf (gray scale vision)
 ![](https://cdn.discordapp.com/attachments/575515565616267273/890570724631265300/Credits.png)
 
 All Credit goes to the original Arthurs of the Port it uses, and the main mod Origins, as well as Pehkui.
-Origins: Apace100 [ https://www.curseforge.com/members/apace100/projects ]
-Origins Reforged: EdwinMindcraft [ https://www.curseforge.com/members/edwinmindcraft/projects ]
-Pehkui: Virtuoel [ https://www.curseforge.com/members/virtuoel/projects ] 
+Origins: [https://www.curseforge.com/members/apace100/projects](Apace100)
+Origins Reforged: [https://www.curseforge.com/members/edwinmindcraft/projects](EdwinMindcraft)
+Pehkui: [https://www.curseforge.com/members/virtuoel/projects](Virtuoel)
 
 ![](https://cdn.discordapp.com/attachments/575515565616267273/890182252393283604/My-Discord.png)
 
